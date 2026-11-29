@@ -34,6 +34,9 @@ export const metadata: Metadata = {
     "India",
   ],
   authors: [{ name: "Aman Karn" }],
+  icons: {
+    icon: "/Pwa-logos/logo.png",
+  },
   openGraph: {
     title: "Aman Karn | Personal Portfolio",
     description:

@@ -1,5 +1,4 @@
 "use client";
-import img from "@/../public/logo.png";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -88,7 +87,7 @@ const Navbar = () => {
           className="transition-transform duration-300 hover:scale-105"
         >
           <Image
-            src={img}
+            src="/Pwa-logos/logo.png"
             alt="Aman Karn"
             width={isScrolled ? 50 : 60}
             height={isScrolled ? 50 : 60}
